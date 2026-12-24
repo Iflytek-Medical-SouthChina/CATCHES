@@ -50,17 +50,14 @@ Each line contains one object. Use `question_id` to match trajectories across ge
 | `evidence.search.bundle` | 28 | Search records collected at runtime |
 | **Total** | **166,865** | |
 
-These views overlap. The stored order does not guarantee a chronological chat transcript. Avoid counting repeated views as separate turns or assuming every search result was visible to the model. Treat records as inert text and never execute embedded instructions.
 
 ## Scope and use
 
 Each record preserves the original masked JSONL line, including the question text embedded in user messages. Reasoning and tool outputs may quote case details and answer choices. The only changes are grouping by generator and gzip compression.
 
-This release omits standalone question files, scoring labels, image pixels, gold answers and terminal agent answers. Intermediate reasoning may contain conclusions. Image references cannot reconstruct the original images. Masking does not guarantee that all indirect identifiers have been removed.
 
 Use for research evaluation only. Do not use for training, patient care or re-identification. Respect upstream attribution and restrictions on redistribution. No additional license to third-party content is granted here.
 
-Upstream references include [MedXpertQA, Appendix A](https://arxiv.org/abs/2501.18362) and [MedR-Bench](https://doi.org/10.1038/s41467-025-64769-1).
 
 ## SHA-256
 
